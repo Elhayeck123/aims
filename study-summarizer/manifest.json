@@ -1,0 +1,42 @@
+{
+  "name": "Study Summarizer",
+  "short_name": "study-summarizer",
+  "version": "1.0.0",
+  "author": "Steven El Hayek",
+  "license": "MIT",
+  "documentation_url": "https://github.com/your-repo/study-summarizer",
+  "terms_of_service": "https://hypercycle.ai/terms",
+  "health_check": {
+    "uri": "/health",
+    "expected_status": 200
+  },
+  "endpoints": [
+    {
+      "uri": "/summarize",
+      "input_methods": ["POST"],
+      "input_body": {
+        "text": "Text to summarize (string)",
+        "session_id": "Optional session ID (string)"
+      },
+      "output": {
+        "summary": "Summarized result (string)"
+      },
+      "documentation": "Summarizes input text into a clear and concise summary.",
+      "example_calls": [
+        {
+          "request": {
+            "text": "The mitochondria is the powerhouse of the cell. It is responsible for..."
+          },
+          "response": {
+            "summary": "The mitochondria is the cell's energy generator, converting nutrients into usable energy."
+          }
+        }
+      ],
+      "costs": {
+        "amount": 0.50,
+        "currency": "USD"
+      },
+      "is_public": true
+    }
+  ]
+}

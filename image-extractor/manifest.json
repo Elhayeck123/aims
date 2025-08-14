@@ -1,0 +1,37 @@
+{
+  "name": "Image to Text",
+  "short_name": "image-to-text",
+  "version": "1.0.0",
+  "author": "Steven El Hayek",
+  "license": "MIT",
+  "documentation_url": "https://github.com/your-repo/image-to-text",
+  "terms_of_service": "https://hypercycle.ai/terms",
+  "endpoints": [
+    {
+      "uri": "/extract",
+      "input_methods": ["POST"],
+      "input_body": {
+        "file": "JPG or PNG image file"
+      },
+      "output": {
+        "extracted_text": "The text extracted from the uploaded image"
+      },
+      "documentation": "Extracts readable text from images using OCR (Tesseract). Supports JPG and PNG.",
+      "example_calls": [
+        {
+          "request": {
+            "file": "A scan of a printed recipe in JPG format"
+          },
+          "response": {
+            "extracted_text": "Ingredients:\n- 1 cup flour\n- 2 eggs\n..."
+          }
+        }
+      ],
+      "costs": {
+        "amount": 0.25,
+        "currency": "USD"
+      },
+      "is_public": true
+    }
+  ]
+}

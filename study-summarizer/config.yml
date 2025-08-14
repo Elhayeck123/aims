@@ -1,0 +1,6 @@
+name: study-summarizer
+version: 1.0.0
+author: steven.elhayek
+description: "Summarizes input text for students using Groq LLaMA3"
+entry_point: main.py
+port: 8000

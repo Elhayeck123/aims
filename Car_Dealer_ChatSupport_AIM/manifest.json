@@ -1,0 +1,29 @@
+{
+  "name": "autoai-car-dealer-chatsupport",
+  "version": "1.0.0",
+  "endpoints": [
+    {
+      "uri": "/chat",
+      "method": "POST",
+      "input_body": {
+        "message": "string",
+        "inventory_url": "string (optional)",
+        "inventory": "array (optional)",
+        "dealer_id": "string (optional)",
+        "user_id": "string (optional)"
+      },
+      "output": {
+        "reply": "string",
+        "suggested_cars": "array"
+      }
+    },
+    {
+      "uri": "/inventory/refresh",
+      "method": "POST",
+      "input_body": { "inventory_url": "string" },
+      "output": { "status": "string", "count": "number" }
+    },
+    { "uri": "/health", "method": "GET", "output": { "status": "string" } },
+    { "uri": "/readiness", "method": "GET", "output": { "status": "string" } }
+  ]
+}

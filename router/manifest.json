@@ -1,0 +1,45 @@
+{
+  "name": "Router",
+  "short_name": "router",
+  "version": "1.0.0",
+  "author": "Steven El Hayek",
+  "license": "MIT",
+  "documentation_url": "https://github.com/your-repo/router",
+  "terms_of_service": "https://hypercycle.ai/terms",
+  "endpoints": [
+    {
+      "uri": "/route",
+      "input_methods": ["POST"],
+      "input_body": {
+        "message": "Natural language user message to classify"
+      },
+      "output": {
+        "intent": "One of: summarize, extract_pdf, extract_image, ask_llm, unknown"
+      },
+      "documentation": "Classifies a natural language message into a specific intent to be routed to the correct study AIM.",
+      "example_calls": [
+        {
+          "request": {
+            "message": "Can you extract this PDF for me?"
+          },
+          "response": {
+            "intent": "extract_pdf"
+          }
+        },
+        {
+          "request": {
+            "message": "How did WW2 start?"
+          },
+          "response": {
+            "intent": "ask_llm"
+          }
+        }
+      ],
+      "costs": {
+        "amount": 0.05,
+        "currency": "USD"
+      },
+      "is_public": true
+    }
+  ]
+}
