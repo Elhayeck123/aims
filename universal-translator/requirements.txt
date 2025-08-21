@@ -1,0 +1,17 @@
+# Web API
+fastapi>=0.111
+uvicorn>=0.30
+
+# Data models
+pydantic>=2.7
+
+# Translation stack
+transformers>=4.43
+torch>=2.3
+sentencepiece>=0.1.99
+sacremoses>=0.1.1
+
+# Utils
+requests>=2.31
+langdetect>=1.0.9
+python-dotenv>=1.0.1

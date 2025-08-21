@@ -1,0 +1,5 @@
+aim:
+  name: universal-translator
+  port: 9005
+  health: /health
+  description: "Translate text, speech, and conversations across 100+ languages."

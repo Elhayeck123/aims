@@ -1,0 +1,13 @@
+{
+  "name": "universal-translator",
+  "version": "1.0.0",
+  "description": "Ultimate multilingual translator AIM (text, speech, interpret).",
+  "endpoints": {
+    "/translate": "Translate text between languages",
+    "/speak": "Convert text into speech",
+    "/listen": "Transcribe speech and translate",
+    "/interpret": "Live speech-to-speech interpreting"
+  },
+  "port": 9005,
+  "author": "Steven El Hayek"
+}
